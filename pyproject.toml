@@ -51,6 +51,7 @@ dependencies = [
     "tomli>=1.2.2;python_version<\"3.11\"",
     "tornado>=6.2.0",
     "traitlets",
+    "defusedxml==0.7.1",
 ]
 dynamic = [
     "version",
